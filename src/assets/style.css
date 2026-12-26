@@ -2,7 +2,7 @@
 
 /* ===== VARIÁVEIS ===== */
 :root {
-    color-scheme: only light;
+  color-scheme: only light;
   --green: #6bb81f;          /* verde do cabeçalho */
   --green-dark: #2f7a17;     /* botões e preços */
   --green-soft: #eaf5dc;     /* fundos suaves */
