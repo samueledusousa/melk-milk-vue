@@ -17,7 +17,7 @@ const produtos = [
       <span class="green-swoosh"></span>
       <p>Aqui você encontra os melhores sabores de sorvetes, picolés, açaí, milk-shakes e muito mais!</p>
       <a class="btn btn-green" :href="`https://wa.me/${WHATSAPP}`" target="_blank" rel="noopener noreferrer">Ver cardápio completo <span>›</span></a>
-    </div>
+      <p><small>Preços ilustrativos. Confirme pelo WhatsApp.</small></p>    </div>
 
     <div class="product-grid">
       <article v-for="p in produtos" :key="p.nome" class="product-card">
